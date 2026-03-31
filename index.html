@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikola Tesla</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="NIKOLATESLA.css">
+</head>
+
+<body>
+    <canvas id="bgLightning" aria-hidden="true"></canvas>
+    <main class="page">
+        
+        <header>
+            <a href="#pocetna">Početna</a>
+            <a href="#tesla-timeline">Život</a> 
+            <a href="#izumi">Izumi</a>
+            <a href="#zanimljivosti">Zanimljivosti</a>
+            <a href="#kviz">Kviz</a>
+            <a href="#izvori">Izvori</a>
+        </header>
+
+        <section id="pocetna">
+            <h1>Nikola Tesla</h1>
+            <p id="prviparagraf">Genije koji je osvijetlio svijet. Upoznajte se sa životom i djelom jednog od najvećih izumitelja svih vremena</p>
+            <br>
+        </section>
+
+        <section class="divovi">
+            <div class="div1">
+                <h2>Život</h2>
+                <p class="tekstdivovi">Istražite ključne trenutke u životu jednog od najvećih umova čovječanstva.</p>
+                <a class="link-saznaj-vise" href="#tesla-timeline"><button class="dugmeudivu">Saznaj više</button></a>
+            </div>
+            <div class="div1">
+                <h2>Izumi</h2>
+                <p class="tekstdivovi">Otkrijte revolucionarne izume koji su oblikovali moderni svijet.</p>
+                <a class="link-saznaj-vise" href="#izumi"><button class="dugmeudivu">Saznaj više</button></a>
+            </div>
+            <div class="div1">
+                <h2>Kviz</h2>
+                <p class="tekstdivovi">Provjerite svoje znanje o Nikoli Tesli kroz zabavan i interaktivan kviz.</p>
+                <a class="link-saznaj-vise" href="#kviz"><button class="dugmeudivu">Saznaj više</button></a>
+            </div>
+        </section>
+
+        <section class="tesla-video" aria-label="Tesla video">
+            <video class="tesla-video__player" controls muted loop playsinline preload="metadata">
+                <source src="gif.mp4" type="video/mp4">
+                Tvoj browser ne podržava HTML5 video.
+            </video>
+        </section>
+
+        <br><br>
+
+        <section class="tesla-timeline" id="tesla-timeline" aria-labelledby="timeline-title">
+            <div class="timeline-wrap">
+                <h1 class="timeline-title" id="timeline-title">Život i Vremenska Linija</h1>
+                <div class="timeline" role="list" aria-label="Vremenska linija Nikole Tesle">
+                    <!-- 1856 -->
+                    <article class="timeline-item is-right" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year"><time datetime="1856">1856</time></h3>
+                            <p class="timeline-text">Rođenje u Smiljanu, Austrijsko carstvo (današnja Hrvatska).</p>
+                        </div>
+                    </article>
+                    <!-- 1884 -->
+                    <article class="timeline-item is-left" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year"><time datetime="1884">1884</time></h3>
+                            <p class="timeline-text">Dolazak u Sjedinjene Američke Države i početak rada sa Thomasom Edisonom.</p>
+                        </div>
+                    </article>
+                    <!-- 1887–1888 -->
+                    <article class="timeline-item is-right" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year">
+                                <time datetime="1887">1887</time><span class="timeline-dash">–</span><time datetime="1888">1888</time>
+                            </h3>
+                            <p class="timeline-text">Razvija i patentira sistem naizmjenične struje (AC), uključujući polifazni indukcioni motor.</p>
+                        </div>
+                    </article>
+                    <!-- 1891 -->
+                    <article class="timeline-item is-left" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year"><time datetime="1891">1891</time></h3>
+                            <p class="timeline-text">Izum Teslinog kalema (Tesla coil), transformatora za proizvodnju visokofrekventne naizmjenične struje.</p>
+                        </div>
+                    </article>
+                    <!-- 1901–1905 -->
+                    <article class="timeline-item is-right" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year">
+                                <time datetime="1901">1901</time><span class="timeline-dash">–</span><time datetime="1905">1905</time>
+                            </h3>
+                            <p class="timeline-text">Izgradnja Wardenclyffe tornja na Long Islandu za bežični prijenos energije i komunikaciju.</p>
+                        </div>
+                    </article>
+                    <!-- 1943 -->
+                    <article class="timeline-item is-left" role="listitem">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-year"><time datetime="1943">1943</time></h3>
+                            <p class="timeline-text">Smrt u hotelu New Yorker u New Yorku u 86. godini života.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <h1 class="main-title">Izumi</h1>
+
+        <section id="izumi">
+            <section class="gallery-section">
+                <div class="gallery">
+                    <div class="item">
+                        <img src="ac_struja.png" alt="Naizmjenična struja (AC)">
+                        <p>Naizmjenična struja (AC)</p>
+                        <p class="desc">
+                            Teslin sistem polifazne naizmjenične struje omogućio je efikasan prijenos električne energije na velike udaljenosti, što je osnova modernih elektroenergetskih mreža.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="motor.png" alt="Indukcioni motor (1887)">
+                        <p>Indukcioni motor (1887)</p>
+                        <p class="desc">
+                            Revolucionarni motor bez četkica koji koristi obrtno magnetno polje. Danas pokreće sve, od kućanskih aparata do industrijskih mašina i električnih automobila.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="kalem.png" alt="Teslin kalem (1891)">
+                        <p>Teslin kalem (1891)</p>
+                        <p class="desc">
+                           Uređaj za proizvodnju visokog napona i visokofrekventne struje. Ovaj izum je bio ključan za eksperimente u bežičnoj komunikaciji i radio-tehnologiji.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="toranj.png" alt="Bežični prijenos (Wardenclyffe)">
+                        <p>Bežični prijenos (Wardenclyffe)</p>
+                        <p class="desc">
+                            Projekat Wardenclyffe bio je Teslina vizija globalnog sistema za bežični prijenos informacija i energije, preteča današnjeg interneta i Wi-Fi 
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="radio.png" alt="Radio (1897)">
+                        <p>Radio (1897)</p>
+                        <p class="desc">
+                             Iako često pripisivan drugima, Tesla je prvi razvio osnovni sistem radija i patentirao ga. Njegovi patenti su kasnije priznati kao osnova za svu radio tehnologiju.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="brod.png" alt="Daljinsko upravljanje (1898)">
+                        <p>Daljinsko upravljanje (1898)</p>
+                        <p class="desc">
+                            Tesla je šokirao svijet demonstracijom broda na daljinsko upravljanje u New Yorku. To je bio predak današnjih dronova, robota i daljinskih upravljača.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="nijagara.png" alt="Hidroelektrana na Nijagari">
+                        <p>Hidroelektrana na Nijagari</p>
+                        <p class="desc">
+                            Prva velika hidroelektrana na svijetu koja je koristila Teslin sistem naizmjenične struje. Ovo je označilo konačnu pobjedu Tesline struje nad Edisonovom.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <img src="xray.png" alt="X-Zrake (Sjenografija)">
+                        <p>X-Zrake (Sjenografija)</p>
+                        <p class="desc">
+                            Tesla je eksperimentisao sa "zrakama sjenki" istovremeno kad i Rentgen. Upozoravao je na opasnost od zračenja prije nego što je to bilo opšte poznato.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Stari #lightbox DIV je UKLONJEN -->
+
+        <section id="zanimljivosti">
+            <h1>Zanimljivosti</h1>
+            <div class="zanimljivostidiv">
+                <details>
+                    <summary>Fotografsko pamćenje</summary>
+                    <p class="zanimljivostitekst">Tesla je imao eidetsko (fotografsko) pamćenje. Mogao je u mislima vizualizovati cijele izume...</p>
+                </details>
+            </div>
+            <div class="zanimljivostidiv">
+                <details>
+                    <summary>Koliko jezika je Tesla govorio?</summary>
+                    <p class="zanimljivostitekst">Nikola Tesla je govorio čak osam jezika: srpski, češki, engleski, francuski, njemački, mađarski, italijanski i latinski.</p>
+                </details>
+            </div>
+            <div class="zanimljivostidiv">
+                <details>
+                    <summary>Nikada se nije oženio</summary>
+                    <p class="zanimljivostitekst">Smatrao je da bi brak i porodični život ometali njegov naučni rad.</p>
+                </details>
+            </div>
+            <div class="zanimljivostidiv">
+                <details>
+                    <summary>Bio je opsjednut brojem 3</summary>
+                    <p class="zanimljivostitekst">Tesla je imao neobične navike – prije ulaska u zgradu znao je obići blok tri puta...</p>
+                </details>
+            </div>
+        </section>
+
+        <h1 id="kviz">Kviz Znanja</h1>
+        <section class="kviz-sekcija">
+            <div class="kviz-red">
+                <div class="pitanje-container">
+                    <p class="pitanje-naslov">1. Koje godine je rođen Nikola Tesla?</p>
+                    <label><input type="radio" name="pitanje1" value="1856"> 1856</label>
+                    <label><input type="radio" name="pitanje1" value="1884"> 1884</label>
+                    <label><input type="radio" name="pitanje1" value="1943"> 1943</label>
+                    <div class="rezultat"></div>
+                </div>
+                <div class="pitanje-container">
+                    <p class="pitanje-naslov">2. Koji sistem je Tesla unaprijedio?</p>
+                    <label><input type="radio" name="pitanje2" value="DC"> Istosmjerna (DC)</label>
+                    <label><input type="radio" name="pitanje2" value="AC"> Naizmjenična (AC)</label>
+                    <label><input type="radio" name="pitanje2" value="PC"> Pulsirajuća (PC)</label>
+                    <div class="rezultat"></div>
+                </div>
+                <div class="pitanje-container">
+                    <p class="pitanje-naslov">3. U kojem gradu je Tesla preminuo?</p>
+                    <label><input type="radio" name="pitanje3" value="Beograd"> Beograd</label>
+                    <label><input type="radio" name="pitanje3" value="Pariz"> Pariz</label>
+                    <label><input type="radio" name="pitanje3" value="NewYork"> New York</label>
+                    <div class="rezultat"></div>
+                </div>
+            </div>
+            <div class="kviz-red">
+                <div class="pitanje-container">
+                    <p class="pitanje-naslov">4. Kako se zvao Teslin toranj?</p>
+                    <label><input type="radio" name="pitanje4" value="Eiffel"> Eiffelov toranj</label>
+                    <label><input type="radio" name="pitanje4" value="Kalem"> Teslin kalem</label>
+                    <label><input type="radio" name="pitanje4" value="Wardenclyffe"> Wardenclyffe toranj</label>
+                    <div class="rezultat"></div>
+                </div>
+                <div class="pitanje-container">
+                    <p class="pitanje-naslov">5. Koji izum NIJE Teslin?</p>
+                    <label><input type="radio" name="pitanje5" value="Indukcioni"> Indukcioni motor</label>
+                    <label><input type="radio" name="pitanje5" value="Telefon"> Telefon</label>
+                    <label><input type="radio" name="pitanje5" value="Radio"> Radio</label>
+                    <div class="rezultat"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="izvori">
+            <h1>Izvori</h1>
+            <div id="izvori-div">
+                <p>Britannica: <a href="https://www.britannica.com/biography/Nikola-Tesla">Nikola Tesla</a></p>
+                <p>Tesla Science Center at Wardenclyffe: <a href="https://teslasciencecenter.org/">Invention</a></p>
+                <p>Wikipedia: <a href="https://sh.wikipedia.org/wiki/Nikola_Tesla">Nikola Tesla</a></p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Autori: Stefan Tripunovic, Anastasija Demonjic, Teodora Milivojevic, Boris Mitrovic</p>
+            <p>Škola: Saobracajna i Elektro skola Doboj Razred: II-2</p>
+        </footer>
+    </main>
+
+    <!-- Dugme za vrh -->
+    <button onclick="topFunction()" id="myBtn" title="Povratak na vrh">
+        <span class="arrow-up"></span>
+    </button>
+
+    <!-- Lightbox modal za slike -->
+    <div id="slikaModal" class="modal">
+      <span class="zatvori">&times;</span>
+      <img class="modal-sadrzaj" id="img01">
+      <div id="naslovSlike"></div>
+    </div>
+
+    <script src="lightning-bg.js"></script>
+    <script src="skripta.js"></script>
+</body>
+</html>
